@@ -41205,6 +41205,9 @@
             "Focus Blast",
             "Foul Play"
         ],
+        "elite_cm": [
+            "Kowtow Cleave"
+        ],
         "shadow": false,
         "released": true
     },
