@@ -23,44 +23,6 @@
         ],
         "eff_date": "2026-11-21"
     },
-    {
-        "id": 36,
-        "name": "Mega Clefable",
-        "form": "Mega",
-        "types": [
-            "Fairy",
-            "Flying"
-        ],
-        "stats": {
-            "baseStamina": 216,
-            "baseAttack": 253,
-            "baseDefense": 205
-        },
-        "fm": [
-            "Charge Beam",
-            "Zen Headbutt",
-            "Charm",
-            "Fairy Wind"
-        ],
-        "cm": [
-            "Dazzling Gleam",
-            "Psychic",
-            "Moonblast",
-            "Meteor Mash",
-            "Swift",
-            "Draining Kiss"
-        ],
-        "elite_fm": [
-            "Pound"
-        ],
-        "temp_cm": [
-            "Moonblast+"
-        ],
-        "shadow": false,
-        "released": true,
-        "raid_tier": 8,
-        "eff_date": "2026-11-28"
-    },
 
     {
         "id": 154,

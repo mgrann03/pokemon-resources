@@ -3733,6 +3733,44 @@
         "raid_tier": 3
     },
     {
+        "id": 36,
+        "name": "Mega Clefable",
+        "form": "Mega",
+        "fm": [
+            "Charge Beam",
+            "Zen Headbutt",
+            "Charm",
+            "Fairy Wind"
+        ],
+        "cm": [
+            "Dazzling Gleam",
+            "Psychic",
+            "Moonblast",
+            "Meteor Mash",
+            "Swift",
+            "Draining Kiss",
+            "Mystical Fire"
+        ],
+        "shadow": false,
+        "released": true,
+        "raid_tier": 4,
+        "elite_fm": [
+            "Pound"
+        ],
+        "types": [
+            "Fairy",
+            "Flying"
+        ],
+        "stats": {
+            "baseStamina": 216,
+            "baseAttack": 253,
+            "baseDefense": 205
+        },
+        "temp_cm": [
+            "Moonblast+"
+        ]
+    },
+    {
         "id": 37,
         "name": "Vulpix",
         "form": "Normal",
