@@ -2523,6 +2523,17 @@
         "energy_delta": -100
     },
     {
+        "id": 509,
+        "name": "Chilling Water+",
+        "mega_temp": true,
+        "type": "Water",
+        "power": 160.0,
+        "duration": 3500,
+        "damage_window_start": 2050,
+        "damage_window_end": 3100,
+        "energy_delta": -100
+    },
+    {
         "id": 512,
         "name": "Liquidation+",
         "mega_temp": true,

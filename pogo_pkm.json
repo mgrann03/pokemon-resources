@@ -5610,7 +5610,10 @@
             "baseStamina": 216,
             "baseAttack": 224,
             "baseDefense": 259
-        }
+        },
+        "temp_cm": [
+            "Chilling Water+"
+        ]
     },
     {
         "id": 80,

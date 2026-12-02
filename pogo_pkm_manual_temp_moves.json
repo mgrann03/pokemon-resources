@@ -40,6 +40,14 @@
         ]
     },
     {
+        "id": 80,
+        "name": "Mega Slowbro",
+        "form": "Mega",
+        "temp_cm": [
+            "Chilling Water+"
+        ]
+    },
+    {
         "id": 121,
         "name": "Mega Starmie",
         "form": "Mega",
