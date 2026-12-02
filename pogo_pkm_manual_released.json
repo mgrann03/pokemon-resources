@@ -90,6 +90,18 @@
         "released": true
     },
     {
+        "id": 705,
+        "name": "Sliggoo",
+        "form": "Hisuian",
+        "released": true
+    },
+    {
+        "id": 706,
+        "name": "Goodra",
+        "form": "Hisuian",
+        "released": true
+    },
+    {
         "id": 721,
         "name": "Volcanion",
         "form": "Normal",

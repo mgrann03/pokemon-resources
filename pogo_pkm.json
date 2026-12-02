@@ -31026,7 +31026,7 @@
             "Water Pulse"
         ],
         "shadow": false,
-        "released": false
+        "released": true
     },
     {
         "id": 706,
@@ -31082,7 +31082,7 @@
             "Hydro Pump"
         ],
         "shadow": false,
-        "released": false
+        "released": true
     },
     {
         "id": 707,
