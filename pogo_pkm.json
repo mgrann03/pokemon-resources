@@ -534,7 +534,8 @@
         },
         "fm": [
             "Water Gun",
-            "Bite"
+            "Bite",
+            "Waterfall"
         ],
         "cm": [
             "Aqua Jet",
@@ -3723,7 +3724,8 @@
             "Moonblast",
             "Meteor Mash",
             "Swift",
-            "Draining Kiss"
+            "Draining Kiss",
+            "Mystical Fire"
         ],
         "elite_fm": [
             "Pound"
@@ -5349,7 +5351,9 @@
         "cm": [
             "Thunderbolt",
             "Stone Edge",
-            "Rock Blast"
+            "Rock Blast",
+            "Rock Slide",
+            "Earth Power"
         ],
         "shadow": true,
         "released": true,
@@ -5403,7 +5407,9 @@
         "cm": [
             "Stone Edge",
             "Rock Blast",
-            "Wild Charge"
+            "Wild Charge",
+            "Rock Slide",
+            "Brick Break"
         ],
         "elite_fm": [
             "Rollout"
@@ -7230,7 +7236,8 @@
             "Ice Beam",
             "Psybeam",
             "Surf",
-            "Aqua Jet"
+            "Aqua Jet",
+            "Triple Axel"
         ],
         "elite_fm": [
             "Tackle"
@@ -7256,7 +7263,8 @@
             "Ice Beam",
             "Psybeam",
             "Surf",
-            "Aqua Jet"
+            "Aqua Jet",
+            "Triple Axel"
         ],
         "shadow": false,
         "released": true,
@@ -7412,12 +7420,15 @@
         },
         "fm": [
             "Thunder Shock",
-            "Low Kick"
+            "Low Kick",
+            "Karate Chop"
         ],
         "cm": [
             "Thunder Punch",
             "Thunderbolt",
-            "Thunder"
+            "Thunder",
+            "Cross Chop",
+            "Wild Charge"
         ],
         "shadow": true,
         "released": true,
@@ -8099,7 +8110,8 @@
         "cm": [
             "Ancient Power",
             "Hydro Pump",
-            "Rock Blast"
+            "Rock Blast",
+            "Scald"
         ],
         "elite_fm": [
             "Rock Throw"
@@ -9659,7 +9671,8 @@
         },
         "fm": [
             "Tackle",
-            "Charge Beam"
+            "Charge Beam",
+            "Thunder Shock"
         ],
         "cm": [
             "Power Gem",
@@ -9827,7 +9840,8 @@
         },
         "fm": [
             "Rock Throw",
-            "Counter"
+            "Counter",
+            "Low Kick"
         ],
         "cm": [
             "Stone Edge",
@@ -9855,7 +9869,8 @@
         },
         "fm": [
             "Rock Throw",
-            "Counter"
+            "Counter",
+            "Low Kick"
         ],
         "cm": [
             "Stone Edge",
@@ -14235,7 +14250,8 @@
             "Close Combat",
             "Dynamic Punch",
             "Superpower",
-            "Upper Hand"
+            "Upper Hand",
+            "Chilling Water"
         ],
         "shadow": true,
         "released": true,
@@ -16358,7 +16374,8 @@
             "Cross Poison",
             "Water Pulse",
             "Rock Blast",
-            "Liquidation"
+            "Liquidation",
+            "Rock Slide"
         ],
         "shadow": true,
         "released": true
@@ -17332,7 +17349,8 @@
         "cm": [
             "Stone Edge",
             "Zap Cannon",
-            "Focus Blast"
+            "Focus Blast",
+            "Meteor Beam"
         ],
         "elite_cm": [
             "Earthquake"
@@ -17362,7 +17380,8 @@
         "cm": [
             "Blizzard",
             "Earthquake",
-            "Focus Blast"
+            "Focus Blast",
+            "Ice Beam"
         ],
         "elite_cm": [
             "Thunder"
@@ -18224,7 +18243,8 @@
             "Brave Bird",
             "Heat Wave",
             "Close Combat",
-            "Fly"
+            "Fly",
+            "Blaze Kick"
         ],
         "elite_fm": [
             "Gust"
@@ -18246,7 +18266,8 @@
             "Brave Bird",
             "Heat Wave",
             "Close Combat",
-            "Fly"
+            "Fly",
+            "Blaze Kick"
         ],
         "shadow": false,
         "released": true,
@@ -20274,7 +20295,8 @@
             "Energy Ball",
             "Outrage",
             "Weather Ball Ice",
-            "Icy Wind"
+            "Icy Wind",
+            "Chilling Water"
         ],
         "shadow": true,
         "released": true
@@ -20293,7 +20315,8 @@
             "Energy Ball",
             "Outrage",
             "Weather Ball Ice",
-            "Icy Wind"
+            "Icy Wind",
+            "Chilling Water"
         ],
         "shadow": false,
         "released": true,
@@ -24168,13 +24191,15 @@
         },
         "fm": [
             "Water Gun",
-            "Rock Throw"
+            "Rock Throw",
+            "Low Kick"
         ],
         "cm": [
             "Surf",
             "Ancient Power",
             "Body Slam",
-            "Liquidation"
+            "Liquidation",
+            "Rock Slide"
         ],
         "shadow": true,
         "released": true
@@ -25466,12 +25491,15 @@
         },
         "fm": [
             "Acid",
-            "Spark"
+            "Spark",
+            "Volt Switch"
         ],
         "cm": [
             "Crunch",
             "Thunderbolt",
-            "Discharge"
+            "Discharge",
+            "Aqua Tail",
+            "Lunge"
         ],
         "shadow": false,
         "released": true,
@@ -25498,7 +25526,9 @@
             "Thunderbolt",
             "Acid Spray",
             "Dragon Claw",
-            "Liquidation"
+            "Liquidation",
+            "Lunge",
+            "Psychic Fangs"
         ],
         "elite_fm": [
             "Volt Switch"
@@ -25820,7 +25850,8 @@
             "Ice Punch",
             "Surf",
             "Play Rough",
-            "Liquidation"
+            "Liquidation",
+            "Brick Break"
         ],
         "shadow": false,
         "released": true
@@ -25845,7 +25876,8 @@
             "Ice Punch",
             "Surf",
             "Play Rough",
-            "Liquidation"
+            "Liquidation",
+            "Brick Break"
         ],
         "shadow": false,
         "released": true
@@ -29296,7 +29328,8 @@
         "cm": [
             "Flame Charge",
             "Flamethrower",
-            "Crunch"
+            "Crunch",
+            "Swift"
         ],
         "shadow": false,
         "released": true,
@@ -29325,7 +29358,8 @@
             "Flame Charge",
             "Solar Beam",
             "Dark Pulse",
-            "Overheat"
+            "Overheat",
+            "Swift"
         ],
         "shadow": false,
         "released": true
@@ -29353,7 +29387,8 @@
             "Flame Charge",
             "Solar Beam",
             "Dark Pulse",
-            "Overheat"
+            "Overheat",
+            "Swift"
         ],
         "shadow": false,
         "released": true
@@ -30840,7 +30875,8 @@
             "Stomp",
             "Ancient Power",
             "Dragon Claw",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Psychic Fangs"
         ],
         "shadow": true,
         "released": true,
@@ -31561,7 +31597,8 @@
             "Earthquake",
             "Body Slam",
             "Mirror Coat",
-            "Icy Wind"
+            "Icy Wind",
+            "Chilling Water"
         ],
         "shadow": false,
         "released": true,
@@ -33702,7 +33739,8 @@
             "Sand Tomb",
             "Shadow Ball",
             "Earth Power",
-            "Scorching Sands"
+            "Scorching Sands",
+            "Chilling Water"
         ],
         "shadow": true,
         "released": true
@@ -33720,7 +33758,8 @@
             "baseDefense": 224
         },
         "fm": [
-            "Counter"
+            "Counter",
+            "Soak"
         ],
         "cm": [
             "Mirror Coat"
@@ -34861,7 +34900,8 @@
             "Outrage",
             "Dragon Pulse",
             "Fly",
-            "Swift"
+            "Swift",
+            "Heat Wave"
         ],
         "shadow": false,
         "released": true,
@@ -36440,11 +36480,14 @@
         },
         "fm": [
             "Spark",
-            "Bite"
+            "Bite",
+            "Volt Switch"
         ],
         "cm": [
             "Crunch",
-            "Thunder"
+            "Thunder",
+            "Dig",
+            "Psychic Fangs"
         ],
         "shadow": false,
         "released": true
@@ -37076,9 +37119,58 @@
         "released": true
     },
     {
+        "id": 854,
+        "name": "Sinistea",
+        "form": "P_halloween_2026_01",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": false
+    },
+    {
         "id": 855,
         "name": "Polteageist",
         "form": "Normal",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 248,
+            "baseDefense": 189
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch",
+            "Hex"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": true
+    },
+    {
+        "id": 855,
+        "name": "Polteageist",
+        "form": "Antique",
         "types": [
             "Ghost"
         ],
@@ -37116,55 +37208,6 @@
             "Astonish",
             "Sucker Punch",
             "Hex"
-        ],
-        "cm": [
-            "Shadow Ball",
-            "Dark Pulse",
-            "Psychic"
-        ],
-        "shadow": false,
-        "released": false
-    },
-    {
-        "id": 855,
-        "name": "Polteageist",
-        "form": "Antique",
-        "types": [
-            "Ghost"
-        ],
-        "stats": {
-            "baseStamina": 155,
-            "baseAttack": 248,
-            "baseDefense": 189
-        },
-        "fm": [
-            "Astonish",
-            "Sucker Punch",
-            "Hex"
-        ],
-        "cm": [
-            "Shadow Ball",
-            "Dark Pulse",
-            "Psychic"
-        ],
-        "shadow": false,
-        "released": true
-    },
-    {
-        "id": 854,
-        "name": "Sinistea",
-        "form": "P_halloween_2026_01",
-        "types": [
-            "Ghost"
-        ],
-        "stats": {
-            "baseStamina": 120,
-            "baseAttack": 134,
-            "baseDefense": 96
-        },
-        "fm": [
-            "Astonish",
-            "Sucker Punch"
         ],
         "cm": [
             "Shadow Ball",
@@ -39944,7 +39987,8 @@
         "cm": [
             "Rock Blast",
             "Rock Tomb",
-            "Ancient Power"
+            "Ancient Power",
+            "Dynamic Punch"
         ],
         "shadow": false,
         "released": true
@@ -40983,7 +41027,8 @@
         "cm": [
             "Aerial Ace",
             "Brave Bird",
-            "Upper Hand"
+            "Upper Hand",
+            "Triple Axel"
         ],
         "shadow": false,
         "released": true
