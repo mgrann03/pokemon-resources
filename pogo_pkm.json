@@ -3980,6 +3980,34 @@
         "raid_tier": 1
     },
     {
+        "id": 41,
+        "name": "Zubat",
+        "form": "Halloween_2026_01",
+        "types": [
+            "Poison",
+            "Flying"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 83,
+            "baseDefense": 73
+        },
+        "fm": [
+            "Quick Attack",
+            "Bite"
+        ],
+        "cm": [
+            "Poison Fang",
+            "Air Cutter",
+            "Swift"
+        ],
+        "elite_cm": [
+            "Sludge Bomb"
+        ],
+        "shadow": true,
+        "released": true
+    },
+    {
         "id": 42,
         "name": "Golbat",
         "form": "Normal",
@@ -4007,6 +4035,34 @@
         "shadow": true,
         "released": true,
         "raid_tier": 3
+    },
+    {
+        "id": 42,
+        "name": "Golbat",
+        "form": "Halloween_2026_01",
+        "types": [
+            "Poison",
+            "Flying"
+        ],
+        "stats": {
+            "baseStamina": 181,
+            "baseAttack": 161,
+            "baseDefense": 150
+        },
+        "fm": [
+            "Wing Attack",
+            "Bite"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Air Cutter",
+            "Poison Fang"
+        ],
+        "elite_cm": [
+            "Ominous Wind"
+        ],
+        "shadow": true,
+        "released": true
     },
     {
         "id": 43,
@@ -9283,6 +9339,34 @@
         "shadow": true,
         "released": true,
         "raid_tier": 3
+    },
+    {
+        "id": 169,
+        "name": "Crobat",
+        "form": "Halloween_2026_01",
+        "types": [
+            "Poison",
+            "Flying"
+        ],
+        "stats": {
+            "baseStamina": 198,
+            "baseAttack": 194,
+            "baseDefense": 178
+        },
+        "fm": [
+            "Air Slash",
+            "Bite",
+            "Gust"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Air Cutter",
+            "Sludge Bomb",
+            "Poison Fang",
+            "Cross Poison"
+        ],
+        "shadow": true,
+        "released": true
     },
     {
         "id": 170,
@@ -36943,6 +37027,30 @@
     {
         "id": 854,
         "name": "Sinistea",
+        "form": "A_halloween_2026_01",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": false
+    },
+    {
+        "id": 854,
+        "name": "Sinistea",
         "form": "Phony",
         "types": [
             "Ghost"
@@ -36992,6 +37100,31 @@
     {
         "id": 855,
         "name": "Polteageist",
+        "form": "A_halloween_2026_01",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 248,
+            "baseDefense": 189
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch",
+            "Hex"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": false
+    },
+    {
+        "id": 855,
+        "name": "Polteageist",
         "form": "Antique",
         "types": [
             "Ghost"
@@ -37013,6 +37146,30 @@
         ],
         "shadow": false,
         "released": true
+    },
+    {
+        "id": 854,
+        "name": "Sinistea",
+        "form": "P_halloween_2026_01",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 120,
+            "baseAttack": 134,
+            "baseDefense": 96
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": false
     },
     {
         "id": 855,
@@ -37038,6 +37195,31 @@
         ],
         "shadow": false,
         "released": true
+    },
+    {
+        "id": 855,
+        "name": "Polteageist",
+        "form": "P_halloween_2026_01",
+        "types": [
+            "Ghost"
+        ],
+        "stats": {
+            "baseStamina": 155,
+            "baseAttack": 248,
+            "baseDefense": 189
+        },
+        "fm": [
+            "Astonish",
+            "Sucker Punch",
+            "Hex"
+        ],
+        "cm": [
+            "Shadow Ball",
+            "Dark Pulse",
+            "Psychic"
+        ],
+        "shadow": false,
+        "released": false
     },
     {
         "id": 856,
