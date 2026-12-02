@@ -3240,7 +3240,8 @@
             "Thunder"
         ],
         "shadow": false,
-        "released": true
+        "released": true,
+        "raid_tier": 3
     },
     {
         "id": 26,
@@ -3755,7 +3756,7 @@
         ],
         "shadow": false,
         "released": true,
-        "raid_tier": 4,
+        "raid_tier": 8,
         "elite_fm": [
             "Pound"
         ],
@@ -5660,7 +5661,7 @@
         ],
         "shadow": false,
         "released": true,
-        "raid_tier": 4,
+        "raid_tier": 8,
         "elite_cm": [
             "Surf"
         ],
@@ -24147,8 +24148,7 @@
             "Energy Ball"
         ],
         "shadow": true,
-        "released": true,
-        "raid_tier": 3
+        "released": true
     },
     {
         "id": 564,
@@ -31281,8 +31281,7 @@
             "Foul Play"
         ],
         "shadow": true,
-        "released": true,
-        "raid_tier": 3
+        "released": true
     },
     {
         "id": 710,
@@ -32220,7 +32219,8 @@
             "Crunch"
         ],
         "shadow": false,
-        "released": true
+        "released": true,
+        "raid_tier": 1
     },
     {
         "id": 726,
@@ -33765,7 +33765,8 @@
             "Mirror Coat"
         ],
         "shadow": false,
-        "released": false
+        "released": true,
+        "raid_tier": 3
     },
     {
         "id": 772,
@@ -34933,8 +34934,7 @@
             "Brutal Swing"
         ],
         "shadow": false,
-        "released": true,
-        "raid_tier": 3
+        "released": true
     },
     {
         "id": 782,
@@ -35896,7 +35896,8 @@
             "Frenzy Plant"
         ],
         "shadow": false,
-        "released": true
+        "released": true,
+        "raid_tier": 3
     },
     {
         "id": 813,
@@ -37043,8 +37044,7 @@
             "Psychic"
         ],
         "shadow": false,
-        "released": true,
-        "raid_tier": 1
+        "released": true
     },
     {
         "id": 854,
@@ -40902,8 +40902,7 @@
             "Iron Head"
         ],
         "shadow": false,
-        "released": true,
-        "raid_tier": 3
+        "released": true
     },
     {
         "id": 969,
@@ -41729,7 +41728,8 @@
             "Icy Wind"
         ],
         "shadow": false,
-        "released": true
+        "released": true,
+        "raid_tier": 1
     },
     {
         "id": 997,
