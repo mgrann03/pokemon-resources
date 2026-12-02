@@ -20360,6 +20360,9 @@
             "Flash Cannon",
             "Mirror Shot"
         ],
+        "elite_cm": [
+            "Magnet Bomb"
+        ],
         "shadow": true,
         "released": true
     },
